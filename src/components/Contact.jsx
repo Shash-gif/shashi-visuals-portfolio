@@ -22,7 +22,6 @@ mb-4
 Let's Work Together
 </motion.h2>
 
-```
   <motion.p
     initial={{ opacity: 0 }}
     whileInView={{ opacity: 1 }}

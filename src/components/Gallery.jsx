@@ -31,7 +31,7 @@ mb-16
 STREET CHRONICLES
 </motion.h2>
 
-```
+
   <div className="columns-1 md:columns-2 lg:columns-3 gap-6 max-w-7xl mx-auto">
 
     {images.map((img, index) => (
